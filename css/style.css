@@ -1649,7 +1649,7 @@ html[lang='en'] .lang-switch::before {
 .device__frame {
   width: 100%;
   height: auto;
-  filter: drop-shadow(0 40px 60px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 24px 48px rgba(1, 16, 20, 0.6));
 }
 
 .device__screen {
