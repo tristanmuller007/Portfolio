@@ -213,7 +213,7 @@
 
       <div class="carousel reveal" id="carousel" aria-roledescription="carrousel" aria-label="Mes projets" data-i18n-attr="aria-label:a11y.projects;aria-roledescription:a11y.carousel">
         <div class="carousel__top">
-          <span class="counter"><b data-counter>01</b> / 07</span>
+          <span class="counter"><b data-counter>01</b> / 10</span>
           <div class="arrows">
             <button class="arrow" type="button" data-prev aria-label="Projet précédent" data-i18n-attr="aria-label:a11y.prevProject">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.6 2.6 5.1 7.1h9.1v1.8H5.1l4.5 4.5-1.2 1.2-6-6L1.8 8l.6-.6 6-6 1.2 1.2Z"/></svg>
@@ -225,6 +225,9 @@
         </div>
 
         <ul class="carousel__data" hidden>
+          <li data-img="assets/img/projects/kliento/cover-720.webp" data-img-lg="assets/img/projects/kliento/cover.webp"          data-name="Kliento"></li>
+          <li data-img="assets/img/projects/carnet/cover-720.webp" data-img-lg="assets/img/projects/carnet/cover.webp"          data-name="Carnet"></li>
+          <li data-img="assets/img/projects/tournois-tennis/cover-720.webp" data-img-lg="assets/img/projects/tournois-tennis/cover.webp"          data-name="Tournois de tennis" data-name-en="Tennis tournaments"></li>
           <li data-img="assets/img/projects/hq-steakhouse/cover-720.webp" data-img-lg="assets/img/projects/hq-steakhouse/cover.webp"          data-name="HQ Steakhouse"></li>
           <li data-img="assets/img/projects/livre-interactif/cover-720.webp" data-img-lg="assets/img/projects/livre-interactif/cover.webp"       data-name="Livre interactif en Qt" data-name-en="Interactive book in Qt"></li>
           <li data-img="assets/img/projects/puissance-4-esp32/cover-720.webp" data-img-lg="assets/img/projects/puissance-4-esp32/cover.webp"  data-name="Puissance 4 sur ESP32" data-name-en="Connect Four on ESP32"></li>
@@ -241,6 +244,36 @@
         <div class="carousel__panels" aria-live="polite">
 
           <article class="carousel__panel is-active">
+            <div class="carousel__text">
+              <span class="label" data-i18n="p8.label">Projet BUT · 2e année · Équipe de 4 · Client réel</span>
+              <h3>Kliento</h3>
+              <p data-i18n="p8.text">Application web de gestion des clients, projets et factures pour un développeur ou une petite agence : espace client sécurisé, demandes, devis, factures, paiements Stripe et synchronisation avec des services externes via leurs API. On a commencé par échanger avec le client, puis rédigé les dossiers d'analyse et de conception avant de coder.</p>
+              <p class="carousel__part"><b data-i18n="projects.part">Ma part</b> <span data-i18n="p8.part">Analyse du besoin avec le client, conception (modèle de données, maquettes Figma) et développement en PHP et SQL.</span></p>
+              <div class="tags"><span>PHP</span><span>SQL</span><span>API</span><span>Figma</span><span>Git</span></div>
+            </div>
+          </article>
+
+          <article class="carousel__panel">
+            <div class="carousel__text">
+              <span class="label" data-i18n="p9.label">Projet perso · Application iOS</span>
+              <h3 data-i18n="p9.title">Carnet, appli de suivi sportif</h3>
+              <p data-i18n="p9.text">Mon application iOS de carnet de sport : séances guidées, nutrition et suivi du poids, utilisable hors ligne. J'ai d'abord dessiné tous les écrans sur Figma, puis développé l'application en React Native et TypeScript, avec des tests unitaires sur la logique métier.</p>
+              <p class="carousel__part"><b data-i18n="projects.part">Ma part</b> <span data-i18n="p9.part">De la maquette Figma au code, et les tests de la logique métier (projet solo).</span></p>
+              <div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>Figma</span></div>
+            </div>
+          </article>
+
+          <article class="carousel__panel">
+            <div class="carousel__text">
+              <span class="label" data-i18n="p10.label">Projet BUT · 2e année · Binôme</span>
+              <h3 data-i18n="p10.title">Gestion de tournois de tennis</h3>
+              <p data-i18n="p10.text">Dossier d'analyse et de conception d'une application de gestion de tournois : tirage au sort, tours successifs jusqu'à la finale et statistiques des joueurs. Cas d'utilisation, diagrammes de séquence, modèle de données en UML et planning de type Gantt.</p>
+              <p class="carousel__part"><b data-i18n="projects.part">Ma part</b> <span data-i18n="p10.part">Analyse, modélisation UML et planification, en binôme.</span></p>
+              <div class="tags"><span>UML</span><span>draw.io</span><span data-i18n="p10.tag">Analyse &amp; conception</span></div>
+            </div>
+          </article>
+
+          <article class="carousel__panel">
             <div class="carousel__text">
               <span class="label" data-i18n="p1.label">Projet BUT · 1re année · Client réel</span>
               <h3>HQ Steakhouse &amp; Bar</h3>
@@ -347,50 +380,71 @@
           <a class="link" href="https://github.com/tristanmuller007?tab=repositories" target="_blank" rel="noopener" data-i18n="projects.all">Tous mes dépôts GitHub →</a>
         </div>
         <ol class="pindex__list">
-          <li><a class="pindex__row" href="projects/hq-steakhouse.html">
+          <li><a class="pindex__row" href="#projets">
             <span class="pindex__n">01</span>
+            <span class="pindex__t">Kliento</span>
+            <span class="pindex__c" data-i18n="idx8.c">Application web</span>
+            <span class="pindex__s">PHP · SQL · API · Figma</span>
+            <span class="pindex__go" aria-hidden="true">→</span>
+          </a></li>
+          <li><a class="pindex__row" href="#projets">
+            <span class="pindex__n">02</span>
+            <span class="pindex__t">Carnet</span>
+            <span class="pindex__c" data-i18n="idx9.c">Application iOS</span>
+            <span class="pindex__s">React Native · TypeScript · Figma</span>
+            <span class="pindex__go" aria-hidden="true">→</span>
+          </a></li>
+          <li><a class="pindex__row" href="#projets">
+            <span class="pindex__n">03</span>
+            <span class="pindex__t" data-i18n="idx10.t">Gestion de tournois de tennis</span>
+            <span class="pindex__c" data-i18n="idx10.c">Analyse &amp; conception</span>
+            <span class="pindex__s">UML · draw.io</span>
+            <span class="pindex__go" aria-hidden="true">→</span>
+          </a></li>
+          <li><a class="pindex__row" href="projects/hq-steakhouse.html">
+            <span class="pindex__n">04</span>
             <span class="pindex__t">HQ Steakhouse & Bar</span>
             <span class="pindex__c" data-i18n="idx1.c">Site web</span>
             <span class="pindex__s">HTML · CSS · CSS Grid · Flexbox</span>
             <span class="pindex__go" aria-hidden="true">→</span>
           </a></li>
           <li><a class="pindex__row" href="projects/livre-interactif.html">
-            <span class="pindex__n">02</span>
+            <span class="pindex__n">05</span>
             <span class="pindex__t" data-i18n="idx2.t">Éditeur de livre interactif</span>
             <span class="pindex__c" data-i18n="idx2.c">Application de bureau</span>
             <span class="pindex__s">C++ · Qt 6 · JSON · HTML</span>
             <span class="pindex__go" aria-hidden="true">→</span>
           </a></li>
           <li><a class="pindex__row" href="projects/puissance-4-esp32.html">
-            <span class="pindex__n">03</span>
+            <span class="pindex__n">06</span>
             <span class="pindex__t" data-i18n="idx3.t">Puissance 4 sur ESP32</span>
             <span class="pindex__c" data-i18n="idx3.c">Système embarqué</span>
             <span class="pindex__s">C++ · Arduino · ESP32 · ESP-NOW</span>
             <span class="pindex__go" aria-hidden="true">→</span>
           </a></li>
           <li><a class="pindex__row" href="projects/memorizz.html">
-            <span class="pindex__n">04</span>
+            <span class="pindex__n">07</span>
             <span class="pindex__t">Memorizz</span>
             <span class="pindex__c" data-i18n="idx4.c">Jeu</span>
             <span class="pindex__s" data-i18n="idx4.s">Java · Processing · POO</span>
             <span class="pindex__go" aria-hidden="true">→</span>
           </a></li>
           <li><a class="pindex__row" href="projects/vetclinic.html">
-            <span class="pindex__n">05</span>
+            <span class="pindex__n">08</span>
             <span class="pindex__t">VetClinic</span>
             <span class="pindex__c" data-i18n="idx5.c">Cahier des charges</span>
             <span class="pindex__s" data-i18n="idx5.s">Cahier des charges · Maquettes · Gestion de projet</span>
             <span class="pindex__go" aria-hidden="true">→</span>
           </a></li>
           <li><a class="pindex__row" href="projects/serveur-raspberry-pi.html">
-            <span class="pindex__n">06</span>
+            <span class="pindex__n">09</span>
             <span class="pindex__t" data-i18n="idx6.t">Serveur web sur Raspberry Pi</span>
             <span class="pindex__c" data-i18n="idx6.c">Systèmes & réseau</span>
             <span class="pindex__s">Linux · Apache · PHP · MariaDB</span>
             <span class="pindex__go" aria-hidden="true">→</span>
           </a></li>
           <li><a class="pindex__row" href="projects/cartes-jpo.html">
-            <span class="pindex__n">07</span>
+            <span class="pindex__n">10</span>
             <span class="pindex__t" data-i18n="idx7.t">Cartes étudiantes pour les JPO</span>
             <span class="pindex__c" data-i18n="idx7.c">Communication</span>
             <span class="pindex__s">Node.js · SVG · QR code · Inkscape</span>
