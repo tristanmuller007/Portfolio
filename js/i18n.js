@@ -101,7 +101,7 @@
     'p10.label': 'University project · Year 2 · Pair project',
     'p10.title': 'Tennis tournament manager',
     'p10.text':
-      'Analysis and design dossier for a tournament-management app: draw, successive rounds up to the final, and player statistics. Use cases, sequence diagrams, a UML data model and a Gantt-style plan.',
+      'Analysis, design and mockups for a tournament-management app: draw, successive rounds up to the final, and player statistics. Use cases, UML diagrams, a Gantt-style plan, then interface mockups in Figma (players, tournament bracket, results, statistics).',
     'p10.part': 'Analysis, UML modelling and planning, as a pair.',
     'p10.tag': 'Analysis &amp; design',
     'idx8.c': 'Web app',
@@ -110,6 +110,7 @@
     'idx10.t': 'Tennis tournament manager',
     'projects.part': 'My part',
     'projects.case': 'Case study →',
+    'projects.figma': 'View the mockups →',
     'projects.index': 'All projects',
     'p6.label': 'University project · Year 1 · Pair project',
     'projects.all': 'All my GitHub repositories →',

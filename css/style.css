@@ -354,6 +354,21 @@ section {
 .icon--java {
   --icon: url(../assets/icons/java.svg);
 }
+.icon--typescript {
+  --icon: url(../assets/icons/typescript.svg);
+}
+.icon--react {
+  --icon: url(../assets/icons/react.svg);
+}
+.icon--expo {
+  --icon: url(../assets/icons/expo.svg);
+}
+.icon--supabase {
+  --icon: url(../assets/icons/supabase.svg);
+}
+.icon--junit {
+  --icon: url(../assets/icons/junit.svg);
+}
 .icon--javascript {
   --icon: url(../assets/icons/javascript.svg);
 }
@@ -830,6 +845,21 @@ html[lang='en'] .lang-switch::before {
 }
 .icon--java {
   --brand: #eafbf6;
+}
+.icon--typescript {
+  --brand: #3178c6;
+}
+.icon--react {
+  --brand: #61dafb;
+}
+.icon--expo {
+  --brand: #4630eb;
+}
+.icon--supabase {
+  --brand: #3ecf8e;
+}
+.icon--junit {
+  --brand: #25a162;
 }
 .icon--cpp {
   --brand: #00599c;
